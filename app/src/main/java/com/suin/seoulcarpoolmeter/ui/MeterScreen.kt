@@ -131,7 +131,7 @@ private fun Simulation(s: MeterUiState, enabled: Boolean, late: Boolean, selectL
 private fun MeterHeader(s: MeterUiState, drive: Boolean) {
     Row(Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
-            Text("서울 카풀 미터기", fontWeight = FontWeight.Bold, fontSize = 23.sp)
+            Text("서울 카풀 미터기", color = White, fontWeight = FontWeight.Bold, fontSize = 23.sp)
             Text("SEOUL CARPOOL METER", color = Dim, fontFamily = mono, fontSize = 12.sp)
         }
         Column(horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(4.dp)) {
